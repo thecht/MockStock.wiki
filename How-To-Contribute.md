@@ -1,15 +1,17 @@
 ## Ways to Contribute
-Here are two ways to contribute to the project using GitHub and GitHub Desktop.
+Here are two ways to contribute to the project using GitHub and GitHub Desktop, both of which are detailed below. Please take note of the Contribution Workflow Guidelines section of the document.
 
-1. Contribute by directly pushing to feature branches in the repo. (Collaborator status necessary.)
-2. Contribute by forking the repo and submitting pull requests. (Collaborator status not necessary.)
+(1) Contribute as a collaborator by directly pushing to feature branches in the repo. (Collaborator status necessary.) 
 
-Both approaches are detailed below. Take note of the Contribution Workflow Guidelines section of the document.
-
+(2) Contribute as a non-collaborator by forking the repo and submitting pull requests. (Collaborator status not necessary.)
 
 #### 1 - Contributing as a Collaborator - Basic Workflow
 
-...to be written...
+1. Clone the repo locally. (In GitHub's web interface, clone the repo by clicking "Clone or Download" and then "Open in Desktop." It should open in GitHub Desktop, if installed, and you can specify the download destination folder.)
+2. Make a new branch. (Click the "Current Branch" button at the top of the GitHub Desktop client, and create your new branch for the code you plan to write. Try to adhere to the Contribution Workflow Guidelines listed further below in the document.)
+3. Write your code. (Your code changes should be reflected in the Desktop application as you write them. Commit your changes with the button in the bottom left, and write a short, apt title for your commit.)
+4. Publish your feature branch to the main repo. (Just click the "Publish" button at the top of the app to push this branch onto the main repo.)
+5. When your feature, bug-fix, or refactor is complete, create a Pull Request using GitHub's web interface. (Select your branch in the web interface. Then click "Pull Request", which can typically be found underneath the green "Clone or Download" button. Request for the code to be merged into "dev," and then when the code is reviewed, it will be pulled into the project and the branch will be closed. If you need to continue working on the branch after submitting a Pull Request, please close the Pull Request so your branch doesn't get deleted prematurely. NOTE: If GitHub's interface says your request cannot automatically be merged, this means there are merge conflicts and your pull request is likely "stale." If this happens, please clean it up, and then resubmit the pull request.)
 
 #### 2 - Contributing as a Non-collaborator - Basic Workflow
 
