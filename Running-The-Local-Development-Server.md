@@ -12,7 +12,7 @@ _(NOTE: You will need to set up a local database for routes requiring database a
 
 #### Setting Up The Database
 
-(1): Download and install the database program you will use (currently, its using PostgreSQL.), as well as a GUI to inspect its contents, and make sure the database is running. Just make sure your database's user & password is set up to correspond with the application's database connection string defined in the appsettings.Development.json file. NOTE: The app can be made to work with SQL Server or MySQL as well, with just a few lines of code changed. Simply provide a SqlServer or MySQL connection string in appsettings.Development.json and toggle the appropriate EFCore provider in the Startup.cs class. (Providers for SqlServer and MySQL are already listed, but are commented out.)
+(1): Download and install the database program you will use (currently, its using PostgreSQL.). Ensure database credentials exist which correspond with the application's database connection string defined in the appsettings.Development.json file. (NOTE: To swap database providers to SqlServer or MySQL, just provide the connection string and toggle the appropriate service in the Startup class.)
 
 (2): Run the EF Core migrations using terminal commands in the project's root folder to set up your database schema.
 
