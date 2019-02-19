@@ -16,9 +16,11 @@ _(NOTE: You will need to set up a local database for routes requiring database a
 
 (2): Run the EF Core migrations using terminal commands in the project's root folder to set up your database schema. The project uses .NET Core's ORM, Entity-Framework-Core (EF Core), to provide easy interoperability between different database providers. This framework provides us with a command line utility allowing us to generate and apply a database schema from our model classes and a database access class. It also provides a sort of versioning, through migrations, and allows team members to easily keep their local development databases up to date by applying the latest migrations to their local database. 
 
-_NOTE: See Microsoft's [**EF Core Documentation**](https://docs.microsoft.com/en-us/ef/core/) for more details._
+# Entity Framework Core
 
-###### Basic EF Core Commands
+See Microsoft's [**EF Core Documentation**](https://docs.microsoft.com/en-us/ef/core/) for details on how to use this ORM framework to interact with a database.
+
+#### Basic EF Core Commands
 
 To update the database schema to the current migration, run:
 
