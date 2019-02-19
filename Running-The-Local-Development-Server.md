@@ -14,9 +14,17 @@ _(NOTE: You will need to set up a local database for routes requiring database a
 
 (1): Download and install the database program you will use (currently, its using PostgreSQL.), as well as a GUI to inspect its contents, and make sure the database is running. Just make sure your database's user & password is set up to correspond with the application's database connection string defined in the appsettings.Development.json file. NOTE: The app can be made to work with SQL Server or MySQL as well, with just a few lines of code changed. Simply provide a SqlServer or MySQL connection string in appsettings.Development.json and toggle the appropriate EFCore provider in the Startup.cs class. (Providers for SqlServer and MySQL are already listed, but are commented out.)
 
-(2): Run the EF Core migrations using terminal commands in the project's root folder to set up your database schema. The project uses .NET Core's ORM, Entity-Framework-Core (EF Core), to provide easy interoperability between different database providers. This framework provides us with a command line utility allowing us to generate and apply a database schema from our model classes and a database access class. It also provides a sort of versioning, through migrations, and allows team members to easily keep their local development databases up to date by applying the latest migrations to their local database. 
+(2): Run the EF Core migrations using terminal commands in the project's root folder to set up your database schema.
 
 # Entity Framework Core
+
+Entity Framework Core (EF Core) is Microsoft's official .NET Core ORM (Object Relational Mapper). It provides the following benefits:
+
+(1): Allows easy interoperability between different database providers (PostgreSQL, SqlServer, MySQL) by swapping just a few lines of code in the Startup class.
+
+(2): Allows us to treat tables/columns as classes/properties, so its easier to work with in an object-oriented language.
+
+(3): Provides us with a command-line migrations utility which can generate and apply a database schema from our data model C# classes, and track migration versioning to easy apply and roll back to newer or older schema migrations.
 
 See Microsoft's [**EF Core Documentation**](https://docs.microsoft.com/en-us/ef/core/) for details on how to use this ORM framework to interact with a database.
 
