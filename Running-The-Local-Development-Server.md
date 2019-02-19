@@ -38,8 +38,6 @@ To update the database schema to a specific migration, run:
 
 `dotnet ef database update [insertMigrationName]`
 
-If you need to change the database schema (like add a new column, table, or constraint), you'll need to (1) update the relevant C# code in the DataModels namespace (in ApplicationDbContext.cs or EntityModels.cs) according to your needs and in adherence to EF Core ORM practices, (2) add a "migration", signifying the change in the entity model, and (3) update the database with your new migration.
-
 To add a new migration, run:
 
 `dotnet ef migrations add [insertMigrationName]`
@@ -48,4 +46,12 @@ To remove the recent migration before an update, run:
 
 `dotnet ef migrations remove`
 
-After adding your new migrations, you can update your database schema with the update command found above.
+#### Changing the Database Schema
+
+If you need to change the database schema (like add a new column, table, or constraint), you'll need to do the following: 
+
+(1) Update the relevant C# code in the DataModels namespace (in ApplicationDbContext.cs or EntityModels.cs) according to your needs and in adherence to EF Core ORM practices, 
+
+(2) Add a "migration", signifying the change in the entity model. Give it a simple and appropriate name. 
+
+(3) Update the database with your new migration.
